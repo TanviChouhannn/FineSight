@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transactions | FineSight</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://kit.fontawesome.com/6f5b7f3f6f.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+    <h2 class="logo">FineSight</h2>
+
+    <ul>
+
+        <li><a href="index.html">Dashboard</a></li>
+
+        <li><a href="transaction.html">Transactions</a></li>
+
+        <li><a href="analytics.html">Analytics</a></li>
+
+        <li><a href="profile.html">Profile</a></li>
+
+    </ul>
+
+</nav>
+
+<!-- Transaction Section -->
+
+<div class="transaction-page">
+
+    <h1>Transactions</h1>
+
+    <p>Add your income and expenses.</p>
+
+    <!-- Form -->
+
+    <div class="transaction-form">
+
+        <input type="text" id="title" placeholder="Transaction Title">
+
+        <input type="number" id="amount" placeholder="Amount">
+
+        <select id="type">
+
+            <option value="">Select Type</option>
+            <option value="Income">Income</option>
+            <option value="Expense">Expense</option>
+
+        </select>
+
+        <select id="category">
+
+            <option value="">Select Category</option>
+
+            <option>Salary</option>
+            <option>Food</option>
+            <option>Shopping</option>
+            <option>Travel</option>
+            <option>Bills</option>
+            <option>Entertainment</option>
+            <option>Health</option>
+            <option>Education</option>
+            <option>Others</option>
+
+        </select>
+
+        <input type="date" id="date">
+
+        <button onclick="addTransaction()">
+
+            Add Transaction
+
+        </button>
+
+    </div>
+
+    <!-- Transaction Table -->
+
+    <div class="transaction-list">
+
+        <h2>All Transactions</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Title</th>
+
+                    <th>Amount</th>
+
+                    <th>Type</th>
+
+                    <th>Category</th>
+
+                    <th>Date</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="transactionTable">
+
+                <tr>
+
+                    <td colspan="6">
+
+                        No Transactions Found
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

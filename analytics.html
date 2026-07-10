@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics | FineSight</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+    <h2 class="logo">FineSight</h2>
+
+    <ul>
+
+        <li><a href="index.html">Dashboard</a></li>
+
+        <li><a href="transaction.html">Transactions</a></li>
+
+        <li><a href="analytics.html">Analytics</a></li>
+
+        <li><a href="profile.html">Profile</a></li>
+
+    </ul>
+
+</nav>
+
+<!-- Analytics Section -->
+
+<div class="analytics-page">
+
+    <h1>Financial Analytics</h1>
+
+    <p>Track your income and expenses.</p>
+
+    <!-- Summary Cards -->
+
+    <div class="analytics-cards">
+
+        <div class="analytics-card">
+
+            <h3>Total Income</h3>
+
+            <h2 id="totalIncome">₹0</h2>
+
+        </div>
+
+        <div class="analytics-card">
+
+            <h3>Total Expense</h3>
+
+            <h2 id="totalExpense">₹0</h2>
+
+        </div>
+
+        <div class="analytics-card">
+
+            <h3>Balance</h3>
+
+            <h2 id="totalBalance">₹0</h2>
+
+        </div>
+
+    </div>
+
+    <!-- Charts -->
+
+    <div class="chart-box">
+
+        <h2>Income vs Expense</h2>
+
+        <canvas id="barChart"></canvas>
+
+    </div>
+
+    
+
+<script src="script.js"></script>
+
+</body>
+</html>

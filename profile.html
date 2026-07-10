@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | FineSight</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+    <h2 class="logo">FineSight</h2>
+
+    <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="transaction.html">Transactions</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li><a href="profile.html">Profile</a></li>
+    </ul>
+
+</nav>
+
+<div class="profile-page">
+
+    <div class="profile-card">
+
+        <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" class="profile-img">
+
+        <h2 id="userName">User Name</h2>
+
+        <p id="userEmail">Email</p>
+
+    </div>
+
+    <div class="summary">
+
+        <div class="summary-box">
+
+            <h3>Total Balance</h3>
+
+            <h2 id="profileBalance">₹0</h2>
+
+        </div>
+
+        <div class="summary-box">
+
+            <h3>Total Income</h3>
+
+            <h2 id="profileIncome">₹0</h2>
+
+        </div>
+
+        <div class="summary-box">
+
+            <h3>Total Expense</h3>
+
+            <h2 id="profileExpense">₹0</h2>
+
+        </div>
+
+    </div>
+
+    <button class="logout-btn" onclick="logout()">
+
+        Logout
+
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
